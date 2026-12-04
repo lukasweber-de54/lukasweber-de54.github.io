@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saisonale Küche und Wochenmärkte in Norddeutschland: Einkauf und Lagerung | Lukas Weber</title>
+  <meta name="description" content="Praktische Orientierung zu saisonalem Einkauf auf norddeutschen Wochenmärkten, richtiger Lagerung von Obst und Gemüse und weniger Lebensmittelverschwendung im Haushalt.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Lukas Weber">
+  <link rel="canonical" href="https://lukasweber-de54.github.io/">
+  <style>
+    :root {
+      --leinen: #f7f4ee;
+      --papier: #ffffff;
+      --marine: #18293a;
+      --bernstein: #b4641e;
+      --tinte: #1e242b;
+      --gedaempft: #515c67;
+      --linie: #dcd6ca;
+      --sand: #f1ece2;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--leinen);
+      color: var(--tinte);
+      font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 15.5px;
+      line-height: 1.7;
+    }
+    header.markt-kopf {
+      background: var(--marine);
+      color: #f8f6f1;
+      padding: 1.4rem 1.25rem;
+      border-bottom: 4px solid var(--bernstein);
+    }
+    .markt-kopf-innen {
+      max-width: 850px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.7rem;
+    }
+    .markt-titel-marke {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.06rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+    }
+    .markt-meta-oben {
+      font-size: 0.82rem;
+      color: #cbd6e2;
+    }
+    main.markt-rahmen {
+      max-width: 850px;
+      margin: 2rem auto 2.5rem;
+      padding: 0 1.25rem;
+    }
+    article.markt-beitrag {
+      background: var(--papier);
+      border: 1px solid var(--linie);
+      padding: 2.1rem 2.2rem;
+    }
+    @media (max-width: 640px) {
+      article.markt-beitrag {
+        padding: 1.4rem 1.15rem;
+      }
+    }
+    h1, h2, h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--marine);
+    }
+    h1 {
+      margin: 0 0 1rem;
+      font-size: 1.82rem;
+      line-height: 1.26;
+    }
+    h2 {
+      margin: 1.85rem 0 0.7rem;
+      font-size: 1.27rem;
+      padding-bottom: 0.35rem;
+      border-bottom: 2px solid var(--sand);
+    }
+    .kernaussage {
+      background: var(--sand);
+      border-left: 4px solid var(--bernstein);
+      padding: 0.95rem 1.15rem;
+      margin: 1.1rem 0 1.5rem;
+      font-size: 0.94rem;
+    }
+    .daten-raster {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 0.9rem;
+      margin: 1.15rem 0 1.55rem;
+    }
+    .daten-karte {
+      border: 1px solid var(--linie);
+      background: #fcfaf6;
+      padding: 0.9rem;
+    }
+    .daten-wert {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--bernstein);
+    }
+    .daten-karte h3 {
+      margin: 0.25rem 0 0.38rem;
+      font-size: 0.98rem;
+    }
+    .daten-karte p {
+      margin: 0;
+      font-size: 0.87rem;
+      color: var(--gedaempft);
+    }
+    .pruefliste {
+      border: 1px solid var(--linie);
+      background: #faf8f3;
+      padding: 1rem 1.2rem;
+      margin: 1.2rem 0;
+    }
+    .pruefliste ul {
+      margin: 0.4rem 0 0;
+      padding-left: 1.2rem;
+    }
+    .pruefliste li {
+      margin-bottom: 0.45rem;
+    }
+    .autor-kasten {
+      margin-top: 2rem;
+      padding: 1.1rem 1.2rem;
+      background: var(--sand);
+      border-top: 3px solid var(--marine);
+      font-size: 0.9rem;
+      color: var(--gedaempft);
+    }
+    .autor-kasten h2 {
+      margin: 0 0 0.45rem;
+      border-bottom: none;
+      padding-bottom: 0;
+      font-size: 1.04rem;
+    }
+    footer.markt-fuss {
+      max-width: 850px;
+      margin: 0 auto 2.4rem;
+      padding: 0 1.25rem;
+      font-size: 0.82rem;
+      color: var(--gedaempft);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+    a {
+      color: var(--bernstein);
+      font-weight: 700;
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Saisonale Küche und Wochenmärkte in Norddeutschland: Einkauf, Lagerung und Frische im Alltag",
+    "description": "Praktischer Leitfaden für saisonalen Einkauf auf regionalen Wochenmärkten, richtige Lagerung frischer Lebensmittel und einfache Wochenplanung im Haushalt.",
+    "inLanguage": "de-DE",
+    "datePublished": "2026-12-04",
+    "dateModified": "2026-12-04",
+    "author": {
+      "@type": "Person",
+      "name": "Lukas Weber",
+      "jobTitle": "Freier Autor für regionales Leben, saisonale Küche, Küstenalltag und Alltagsorganisation",
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Hamburg, Deutschland"
+      }
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="markt-kopf">
+    <div class="markt-kopf-innen">
+      <div class="markt-titel-marke">Norddeutsche Alltagsnotizen</div>
+      <div class="markt-meta-oben">Hamburg, Deutschland | 2026-12-04 | Saison und Küche</div>
+    </div>
+  </header>
+
+  <main class="markt-rahmen">
+    <article class="markt-beitrag">
+      <h1>Saisonale Küche und Wochenmärkte in Norddeutschland: Einkauf, Lagerung und Frische im Alltag</h1>
+
+      <div class="kernaussage">
+        <strong>Auf einen Blick:</strong> Wer seinen Wocheneinkauf am Saisonkalender ausrichtet, Mengen vorab kurz prüft und empfindliches Gemüse getrennt von kälteempfindlichen Sorten lagert, spart Zeit, reduziert Abfälle und behält das Haushaltsbudget leichter im Griff.
+      </div>
+
+      <p>Ob auf dem Wochenmarkt in Hamburg, in kleineren Marktständen im Umland oder beim direkten Einkauf im Viertel: Das Angebot verändert sich im Norden deutlich mit den Jahreszeiten. Zwischen jungem Blattspinat im Frühjahr, Beeren aus dem Alten Land im Sommer und Kohl, Möhren sowie Lageräpfeln im Winter entsteht eine natürliche Abwechslung, die den Speiseplan ohne aufwendige Rezepte strukturiert.</p>
+
+      <h2>1. Warum der Saisonkalender den Alltag vereinfacht</h2>
+      <p>Die Verbraucherinformationen des <a href="https://www.bzfe.de/" rel="noopener noreferrer">Bundeszentrums für Ernährung (BZfE)</a> zeigen, welche Obst- und Gemüsesorten in Deutschland jeweils aus Freilandanbau oder regionaler Lagerware stammen. Produkte in ihrer Haupterntezeit sind meist aromatischer, preislich stabiler und halten bei passender Aufbewahrung mehrere Tage länger als weit gereiste Ware.</p>
+      <p>Auch die Übersichten des <a href="https://www.bmel.de/" rel="noopener noreferrer">Bundesministeriums für Ernährung und Landwirtschaft</a> zur Vermeidung von Lebensmittelabfällen betonen, dass schon ein kurzer Blick in Kühlschrank und Vorratsschrank vor dem Einkauf den Großteil unnötiger Doppelkäufe verhindert.</p>
+
+      <h2>2. Vier einfache Richtwerte für frische Vorräte</h2>
+      <div class="daten-raster">
+        <div class="daten-karte">
+          <div class="daten-wert">4 bis 7 Grad</div>
+          <h3>Kühlschrankzone</h3>
+          <p>Milchprodukte mittig, frischer Fisch und Fleisch ganz unten auf der Glasplatte lagern.</p>
+        </div>
+        <div class="daten-karte">
+          <div class="daten-wert">Kühl und dunkel</div>
+          <h3>Wurzelgemüse</h3>
+          <p>Kartoffeln, Zwiebeln und Kürbis gehören in eine luftige Kiste statt in den Kühlschrank.</p>
+        </div>
+        <div class="daten-karte">
+          <div class="daten-wert">Getrennt halten</div>
+          <h3>Äpfel und Ethylen</h3>
+          <p>Reife Äpfel getrennt von Blattgemüse lagern, damit Salate nicht vorzeitig welken.</p>
+        </div>
+        <div class="daten-karte">
+          <div class="daten-wert">10 Minuten</div>
+          <h3>Wochencheck</h3>
+          <p>Einmal wöchentlich geöffnete Gläser und Reste vorne im Sichtfeld platzieren.</p>
+        </div>
+      </div>
+
+      <h2>3. Bewusste Einkaufsroutine für Markt und Küche</h2>
+      <p>Die Praxistipps der <a href="https://www.verbraucherzentrale.de/" rel="noopener noreferrer">Verbraucherzentrale</a> unterscheiden klar zwischen dem Mindesthaltbarkeitsdatum und dem strengeren Verbrauchsdatum. Viele trockene Vorräte, Joghurt oder Hartkäse sind nach Sicht-, Geruchs- und Geschmacksprobe oft deutlich länger genießbar als aufgedruckt. Drei Gewohnheiten erleichtern jede Marktwoche:</p>
+      <div class="pruefliste">
+        <ul>
+          <li>Vier flexible Hauptgerichte für die Woche festlegen und einen Abend bewusst für Resteverwertung freihalten.</li>
+          <li>Auf dem Wochenmarkt eigene Stoffbeutel und robuste Behälter mitnehmen, damit empfindliche Beeren oder Kräuter unbeschadet nach Hause kommen.</li>
+          <li>Kräuter, Blattgemüse und Beeren erst kurz vor dem Verzehr waschen, damit überschüssige Feuchtigkeit keine Druckstellen fördert.</li>
+        </ul>
+      </div>
+
+      <section class="autor-kasten">
+        <h2>Über den Autor</h2>
+        <p><strong>Lukas Weber</strong> schreibt unabhängig aus Hamburg über regionales Leben in Deutschland, saisonale Küche, Küstenausflüge, Alltagsradeln und digitale Ordnung. Alle Beiträge dienen ausschließlich der sachlichen Information.</p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="markt-fuss">
+    <span>Lukas Weber | Hamburg, Deutschland</span>
+    <span>Unabhängige Alltagsnotiz: Saisonale Küche und Wochenmärkte</span>
+  </footer>
+</body>
+</html>
